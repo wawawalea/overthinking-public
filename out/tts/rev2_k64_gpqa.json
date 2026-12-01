@@ -1,0 +1,111 @@
+{
+  "k64_n_sampled_mode": 64,
+  "cells_covered": [
+    {
+      "family": "science_mc",
+      "model": "14B",
+      "n": 594
+    },
+    {
+      "family": "science_mc",
+      "model": "7B",
+      "n": 594
+    },
+    {
+      "family": "science_mc",
+      "model": "OLMo-7B",
+      "n": 594
+    },
+    {
+      "family": "scienceqa",
+      "model": "14B",
+      "n": 1200
+    },
+    {
+      "family": "scienceqa",
+      "model": "7B",
+      "n": 1200
+    },
+    {
+      "family": "scienceqa",
+      "model": "OLMo-7B",
+      "n": 1200
+    }
+  ],
+  "rates": {
+    "science_mc": {
+      "_pooled": {
+        "k8_rate": 0.2587,
+        "k24_rate": 0.2391,
+        "k64_rate": 0.2318,
+        "k8_null": 0.2359,
+        "k64_null": 0.0499,
+        "n_k64_inst": 1782,
+        "n_k8_inst": 1782
+      },
+      "7B": {
+        "k8_rate": 0.2778,
+        "k24_rate": 0.2727,
+        "k64_rate": 0.2626,
+        "k64_null": 0.0554,
+        "n_k64_inst": 594
+      },
+      "14B": {
+        "k8_rate": 0.3098,
+        "k24_rate": 0.2677,
+        "k64_rate": 0.2609,
+        "k64_null": 0.0497,
+        "n_k64_inst": 594
+      },
+      "OLMo-7B": {
+        "k8_rate": 0.1886,
+        "k24_rate": 0.1768,
+        "k64_rate": 0.1717,
+        "k64_null": 0.0446,
+        "n_k64_inst": 594
+      }
+    },
+    "scienceqa": {
+      "_pooled": {
+        "k8_rate": 0.1433,
+        "k24_rate": 0.0775,
+        "k64_rate": 0.0811,
+        "k8_null": 0.1397,
+        "k64_null": 0.0285,
+        "n_k64_inst": 3600,
+        "n_k8_inst": 3600
+      },
+      "7B": {
+        "k8_rate": 0.115,
+        "k24_rate": 0.055,
+        "k64_rate": 0.05,
+        "k64_null": 0.0364,
+        "n_k64_inst": 1200
+      },
+      "14B": {
+        "k8_rate": 0.1125,
+        "k24_rate": 0.0575,
+        "k64_rate": 0.0617,
+        "k64_null": 0.0208,
+        "n_k64_inst": 1200
+      },
+      "OLMo-7B": {
+        "k8_rate": 0.2025,
+        "k24_rate": 0.12,
+        "k64_rate": 0.1317,
+        "k64_null": 0.0282,
+        "n_k64_inst": 1200
+      }
+    }
+  },
+  "preregistered_reading": {
+    "gpqa_k8_rate": 0.2587,
+    "gpqa_k24_rate": 0.2391,
+    "gpqa_k64_rate": 0.2318,
+    "gpqa_k64_null": 0.0499,
+    "gpqa_k64_obs_null_ratio": 4.645,
+    "verdict": "GPQA is a dense-but-undetectable regime; within-task 0.54 is an open problem, not a failure",
+    "collapsed_toward_null": false
+  },
+  "_note": "k64 uses budgets {512,4096} only; MU=P(4096)-P(512), tau=0.10. k8/k24 computed on the same (model,family) subset from p3_instances. Nulls are equal-p binomial at the stated k via the Phase-3 parameterized a4 code."
+}

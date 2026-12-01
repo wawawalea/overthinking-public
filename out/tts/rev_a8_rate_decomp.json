@@ -1,0 +1,7 @@
+{
+  "task_share": 0.899,
+  "model_share": 0.001,
+  "n_cells": 48,
+  "method": "type-II extra-SS on cell means",
+  "_note": "Exact shares are SS-convention-dependent (type-II cell-mean here; the eval agent's residual-inclusive ANOVA gave ~0.60/0.11). The ROBUST claim for the gema2025 reconciliation is only the DIRECTION: task >> model on the rate axis. Match this to the A6 signature-decomposition convention before quoting a number."
+}

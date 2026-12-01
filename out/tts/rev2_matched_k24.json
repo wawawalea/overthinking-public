@@ -1,0 +1,122 @@
+{
+  "label": "k24_strict",
+  "n_matched_cells": 22,
+  "gate_threshold": 40,
+  "ran": false,
+  "decision": "SKIP -- only 22 matched (model,family) cells survive under k24-strict (< 40); keep the per-seed matched-population analysis (a3_matched_transfer.py / rev_a3_matched_transfer.json) and say so",
+  "cells": [
+    {
+      "base": "Qwen",
+      "family": "gsm8k",
+      "model": "14B"
+    },
+    {
+      "base": "Qwen",
+      "family": "math",
+      "model": "14B"
+    },
+    {
+      "base": "Qwen",
+      "family": "science_mc",
+      "model": "14B"
+    },
+    {
+      "base": "Qwen",
+      "family": "scienceqa",
+      "model": "14B"
+    },
+    {
+      "base": "Qwen",
+      "family": "math",
+      "model": "7B"
+    },
+    {
+      "base": "Qwen",
+      "family": "science_mc",
+      "model": "7B"
+    },
+    {
+      "base": "Qwen",
+      "family": "scienceqa",
+      "model": "7B"
+    },
+    {
+      "base": "Llama",
+      "family": "math",
+      "model": "Llama-8B"
+    },
+    {
+      "base": "Llama",
+      "family": "science_mc",
+      "model": "Llama-8B"
+    },
+    {
+      "base": "Llama",
+      "family": "scienceqa",
+      "model": "Llama-8B"
+    },
+    {
+      "base": "OLMo",
+      "family": "gsm8k",
+      "model": "OLMo-7B"
+    },
+    {
+      "base": "OLMo",
+      "family": "math",
+      "model": "OLMo-7B"
+    },
+    {
+      "base": "OLMo",
+      "family": "science_mc",
+      "model": "OLMo-7B"
+    },
+    {
+      "base": "OLMo",
+      "family": "scienceqa",
+      "model": "OLMo-7B"
+    },
+    {
+      "base": "Phi",
+      "family": "gsm8k",
+      "model": "Phi4-14B"
+    },
+    {
+      "base": "Phi",
+      "family": "math",
+      "model": "Phi4-14B"
+    },
+    {
+      "base": "Phi",
+      "family": "science_mc",
+      "model": "Phi4-14B"
+    },
+    {
+      "base": "Phi",
+      "family": "scienceqa",
+      "model": "Phi4-14B"
+    },
+    {
+      "base": "Qwen",
+      "family": "gsm8k",
+      "model": "QwQ-32B"
+    },
+    {
+      "base": "Qwen",
+      "family": "math",
+      "model": "QwQ-32B"
+    },
+    {
+      "base": "Qwen",
+      "family": "science_mc",
+      "model": "QwQ-32B"
+    },
+    {
+      "base": "Qwen",
+      "family": "scienceqa",
+      "model": "QwQ-32B"
+    }
+  ],
+  "x_model_macro": 0.6722,
+  "x_task_macro": 0.582,
+  "gap": 0.0902
+}

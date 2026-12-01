@@ -1,0 +1,1218 @@
+{
+  "seeds": [
+    31,
+    1234,
+    2026
+  ],
+  "models": [
+    "1.5B",
+    "14B",
+    "32B",
+    "7B",
+    "Llama-8B",
+    "OLMo-7B",
+    "Phi4-14B",
+    "QwQ-32B"
+  ],
+  "families": [
+    "counting",
+    "gsm8k",
+    "livecodebench",
+    "logic",
+    "math",
+    "regression",
+    "science_mc",
+    "scienceqa"
+  ],
+  "per_seed": {
+    "31": {
+      "track_a": {
+        "predictor": {
+          "7B": {
+            "n": 2938,
+            "overthink": 156,
+            "logistic": 0.7644,
+            "gbt": 0.7676
+          },
+          "14B": {
+            "n": 2938,
+            "overthink": 141,
+            "logistic": 0.8199,
+            "gbt": 0.8324
+          },
+          "Llama-8B": {
+            "n": 2938,
+            "overthink": 148,
+            "logistic": 0.849,
+            "gbt": 0.8344
+          },
+          "Phi4-14B": {
+            "n": 2938,
+            "overthink": 132,
+            "logistic": 0.8171,
+            "gbt": 0.8379
+          },
+          "QwQ-32B": {
+            "n": 2938,
+            "overthink": 153,
+            "logistic": 0.8029,
+            "gbt": 0.8174
+          },
+          "OLMo-7B": {
+            "n": 2938,
+            "overthink": 169,
+            "logistic": 0.8188,
+            "gbt": 0.8109
+          },
+          "pooled": {
+            "n": 17628,
+            "overthink": 899,
+            "logistic": 0.7864,
+            "gbt": 0.8151
+          }
+        },
+        "difficulty_control": {
+          "signals": 0.7864,
+          "difficulty": 0.7417,
+          "residualized": 0.7726
+        },
+        "family_transfer": {
+          "per_family": {
+            "counting": {
+              "n": 2400,
+              "overthink": 8,
+              "ood": 0.2806
+            },
+            "gsm8k": {
+              "n": 2400,
+              "overthink": 41,
+              "ood": 0.5922
+            },
+            "livecodebench": {
+              "n": 1080,
+              "overthink": 38,
+              "ood": 0.3565
+            },
+            "logic": {
+              "n": 2400,
+              "overthink": 25,
+              "ood": 0.6706
+            },
+            "math": {
+              "n": 3360,
+              "overthink": 161,
+              "ood": 0.5625
+            },
+            "regression": {
+              "n": 2400,
+              "overthink": 1,
+              "ood": null
+            },
+            "science_mc": {
+              "n": 1188,
+              "overthink": 323,
+              "ood": 0.4911
+            },
+            "scienceqa": {
+              "n": 2400,
+              "overthink": 302,
+              "ood": 0.6551
+            }
+          },
+          "ood_mean": 0.5155
+        },
+        "base_family_transfer": {
+          "Llama": {
+            "models": [
+              "Llama-8B"
+            ],
+            "n": 2938,
+            "overthink": 148,
+            "ood": 0.832
+          },
+          "OLMo": {
+            "models": [
+              "OLMo-7B"
+            ],
+            "n": 2938,
+            "overthink": 169,
+            "ood": 0.8164
+          },
+          "Phi": {
+            "models": [
+              "Phi4-14B"
+            ],
+            "n": 2938,
+            "overthink": 132,
+            "ood": 0.6656
+          },
+          "Qwen": {
+            "models": [
+              "14B",
+              "7B",
+              "QwQ-32B"
+            ],
+            "n": 8814,
+            "overthink": 450,
+            "ood": 0.7656
+          }
+        },
+        "recipe_transfer_qwen": {
+          "held_out_distill": {
+            "models": [
+              "14B",
+              "7B"
+            ],
+            "overthink": 297,
+            "ood": 0.7696
+          },
+          "held_out_RL": {
+            "models": [
+              "QwQ-32B"
+            ],
+            "overthink": 153,
+            "ood": 0.7966
+          }
+        }
+      },
+      "track_b": {
+        "1.5B": {
+          "n": 400,
+          "overthink_large": 40,
+          "auroc": 0.8326
+        },
+        "7B": {
+          "n": 400,
+          "overthink_large": 40,
+          "auroc": 0.8179
+        },
+        "14B": {
+          "n": 400,
+          "overthink_large": 40,
+          "auroc": 0.8448
+        }
+      },
+      "track_c": {
+        "7B": {
+          "disagreement": 0.5525,
+          "conf_long": 0.6882,
+          "conf_short": 0.5637,
+          "sc_entropy_long": 0.7553,
+          "agreement_long": 0.7576,
+          "combined": 0.7722,
+          "n": 2938,
+          "errors": 529
+        },
+        "14B": {
+          "disagreement": 0.6086,
+          "conf_long": 0.6919,
+          "conf_short": 0.6233,
+          "sc_entropy_long": 0.7416,
+          "agreement_long": 0.7403,
+          "combined": 0.7543,
+          "n": 2938,
+          "errors": 329
+        },
+        "Llama-8B": {
+          "disagreement": 0.5634,
+          "conf_long": 0.6936,
+          "conf_short": 0.6046,
+          "sc_entropy_long": 0.7902,
+          "agreement_long": 0.7979,
+          "combined": 0.805,
+          "n": 2938,
+          "errors": 544
+        }
+      }
+    },
+    "1234": {
+      "track_a": {
+        "predictor": {
+          "7B": {
+            "n": 2938,
+            "overthink": 176,
+            "logistic": 0.7509,
+            "gbt": 0.7825
+          },
+          "14B": {
+            "n": 2938,
+            "overthink": 151,
+            "logistic": 0.8303,
+            "gbt": 0.8166
+          },
+          "Llama-8B": {
+            "n": 2938,
+            "overthink": 146,
+            "logistic": 0.8403,
+            "gbt": 0.8507
+          },
+          "Phi4-14B": {
+            "n": 2938,
+            "overthink": 130,
+            "logistic": 0.757,
+            "gbt": 0.8269
+          },
+          "QwQ-32B": {
+            "n": 2938,
+            "overthink": 157,
+            "logistic": 0.8299,
+            "gbt": 0.854
+          },
+          "OLMo-7B": {
+            "n": 2938,
+            "overthink": 158,
+            "logistic": 0.8178,
+            "gbt": 0.8036
+          },
+          "pooled": {
+            "n": 17628,
+            "overthink": 918,
+            "logistic": 0.7778,
+            "gbt": 0.8188
+          }
+        },
+        "difficulty_control": {
+          "signals": 0.7778,
+          "difficulty": 0.7476,
+          "residualized": 0.764
+        },
+        "family_transfer": {
+          "per_family": {
+            "counting": {
+              "n": 2400,
+              "overthink": 9,
+              "ood": 0.4556
+            },
+            "gsm8k": {
+              "n": 2400,
+              "overthink": 48,
+              "ood": 0.416
+            },
+            "livecodebench": {
+              "n": 1080,
+              "overthink": 33,
+              "ood": 0.3378
+            },
+            "logic": {
+              "n": 2400,
+              "overthink": 20,
+              "ood": 0.7557
+            },
+            "math": {
+              "n": 3360,
+              "overthink": 183,
+              "ood": 0.5597
+            },
+            "regression": {
+              "n": 2400,
+              "overthink": 0,
+              "ood": null
+            },
+            "science_mc": {
+              "n": 1188,
+              "overthink": 317,
+              "ood": 0.4827
+            },
+            "scienceqa": {
+              "n": 2400,
+              "overthink": 308,
+              "ood": 0.6505
+            }
+          },
+          "ood_mean": 0.5226
+        },
+        "base_family_transfer": {
+          "Llama": {
+            "models": [
+              "Llama-8B"
+            ],
+            "n": 2938,
+            "overthink": 146,
+            "ood": 0.8306
+          },
+          "OLMo": {
+            "models": [
+              "OLMo-7B"
+            ],
+            "n": 2938,
+            "overthink": 158,
+            "ood": 0.8148
+          },
+          "Phi": {
+            "models": [
+              "Phi4-14B"
+            ],
+            "n": 2938,
+            "overthink": 130,
+            "ood": 0.6578
+          },
+          "Qwen": {
+            "models": [
+              "14B",
+              "7B",
+              "QwQ-32B"
+            ],
+            "n": 8814,
+            "overthink": 484,
+            "ood": 0.7737
+          }
+        },
+        "recipe_transfer_qwen": {
+          "held_out_distill": {
+            "models": [
+              "14B",
+              "7B"
+            ],
+            "overthink": 327,
+            "ood": 0.7564
+          },
+          "held_out_RL": {
+            "models": [
+              "QwQ-32B"
+            ],
+            "overthink": 157,
+            "ood": 0.8228
+          }
+        }
+      },
+      "track_b": {
+        "1.5B": {
+          "n": 400,
+          "overthink_large": 36,
+          "auroc": 0.9047
+        },
+        "7B": {
+          "n": 400,
+          "overthink_large": 36,
+          "auroc": 0.8814
+        },
+        "14B": {
+          "n": 400,
+          "overthink_large": 36,
+          "auroc": 0.91
+        }
+      },
+      "track_c": {
+        "7B": {
+          "disagreement": 0.5655,
+          "conf_long": 0.7029,
+          "conf_short": 0.5828,
+          "sc_entropy_long": 0.7759,
+          "agreement_long": 0.7794,
+          "combined": 0.798,
+          "n": 2938,
+          "errors": 528
+        },
+        "14B": {
+          "disagreement": 0.6094,
+          "conf_long": 0.7653,
+          "conf_short": 0.7681,
+          "sc_entropy_long": 0.7494,
+          "agreement_long": 0.7493,
+          "combined": 0.8179,
+          "n": 2938,
+          "errors": 324
+        },
+        "Llama-8B": {
+          "disagreement": 0.5685,
+          "conf_long": 0.7327,
+          "conf_short": 0.6078,
+          "sc_entropy_long": 0.7862,
+          "agreement_long": 0.7893,
+          "combined": 0.7995,
+          "n": 2938,
+          "errors": 545
+        }
+      }
+    },
+    "2026": {
+      "track_a": {
+        "predictor": {
+          "7B": {
+            "n": 2938,
+            "overthink": 176,
+            "logistic": 0.7679,
+            "gbt": 0.8012
+          },
+          "14B": {
+            "n": 2938,
+            "overthink": 153,
+            "logistic": 0.8451,
+            "gbt": 0.8334
+          },
+          "Llama-8B": {
+            "n": 2938,
+            "overthink": 152,
+            "logistic": 0.8228,
+            "gbt": 0.8189
+          },
+          "Phi4-14B": {
+            "n": 2938,
+            "overthink": 113,
+            "logistic": 0.7554,
+            "gbt": 0.7982
+          },
+          "QwQ-32B": {
+            "n": 2938,
+            "overthink": 167,
+            "logistic": 0.8213,
+            "gbt": 0.8501
+          },
+          "OLMo-7B": {
+            "n": 2938,
+            "overthink": 169,
+            "logistic": 0.7956,
+            "gbt": 0.7853
+          },
+          "pooled": {
+            "n": 17628,
+            "overthink": 930,
+            "logistic": 0.7741,
+            "gbt": 0.8057
+          }
+        },
+        "difficulty_control": {
+          "signals": 0.7741,
+          "difficulty": 0.7467,
+          "residualized": 0.7613
+        },
+        "family_transfer": {
+          "per_family": {
+            "counting": {
+              "n": 2400,
+              "overthink": 12,
+              "ood": 0.3884
+            },
+            "gsm8k": {
+              "n": 2400,
+              "overthink": 42,
+              "ood": 0.4966
+            },
+            "livecodebench": {
+              "n": 1080,
+              "overthink": 47,
+              "ood": 0.3418
+            },
+            "logic": {
+              "n": 2400,
+              "overthink": 27,
+              "ood": 0.7603
+            },
+            "math": {
+              "n": 3360,
+              "overthink": 155,
+              "ood": 0.5469
+            },
+            "regression": {
+              "n": 2400,
+              "overthink": 1,
+              "ood": null
+            },
+            "science_mc": {
+              "n": 1188,
+              "overthink": 298,
+              "ood": 0.4958
+            },
+            "scienceqa": {
+              "n": 2400,
+              "overthink": 348,
+              "ood": 0.6299
+            }
+          },
+          "ood_mean": 0.5228
+        },
+        "base_family_transfer": {
+          "Llama": {
+            "models": [
+              "Llama-8B"
+            ],
+            "n": 2938,
+            "overthink": 152,
+            "ood": 0.8229
+          },
+          "OLMo": {
+            "models": [
+              "OLMo-7B"
+            ],
+            "n": 2938,
+            "overthink": 169,
+            "ood": 0.7847
+          },
+          "Phi": {
+            "models": [
+              "Phi4-14B"
+            ],
+            "n": 2938,
+            "overthink": 113,
+            "ood": 0.6355
+          },
+          "Qwen": {
+            "models": [
+              "14B",
+              "7B",
+              "QwQ-32B"
+            ],
+            "n": 8814,
+            "overthink": 496,
+            "ood": 0.7825
+          }
+        },
+        "recipe_transfer_qwen": {
+          "held_out_distill": {
+            "models": [
+              "14B",
+              "7B"
+            ],
+            "overthink": 329,
+            "ood": 0.7635
+          },
+          "held_out_RL": {
+            "models": [
+              "QwQ-32B"
+            ],
+            "overthink": 167,
+            "ood": 0.7777
+          }
+        }
+      },
+      "track_b": {
+        "1.5B": {
+          "n": 400,
+          "overthink_large": 31,
+          "auroc": 0.8676
+        },
+        "7B": {
+          "n": 400,
+          "overthink_large": 31,
+          "auroc": 0.8395
+        },
+        "14B": {
+          "n": 400,
+          "overthink_large": 31,
+          "auroc": 0.8735
+        }
+      },
+      "track_c": {
+        "7B": {
+          "disagreement": 0.5337,
+          "conf_long": 0.7075,
+          "conf_short": 0.5477,
+          "sc_entropy_long": 0.7712,
+          "agreement_long": 0.7733,
+          "combined": 0.7928,
+          "n": 2938,
+          "errors": 521
+        },
+        "14B": {
+          "disagreement": 0.6069,
+          "conf_long": 0.7633,
+          "conf_short": 0.7496,
+          "sc_entropy_long": 0.7741,
+          "agreement_long": 0.7735,
+          "combined": 0.8206,
+          "n": 2938,
+          "errors": 320
+        },
+        "Llama-8B": {
+          "disagreement": 0.5777,
+          "conf_long": 0.7096,
+          "conf_short": 0.6146,
+          "sc_entropy_long": 0.7823,
+          "agreement_long": 0.7897,
+          "combined": 0.7941,
+          "n": 2938,
+          "errors": 537
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "predictor": {
+      "7B": {
+        "logistic": {
+          "mean": 0.7611,
+          "std": 0.0073,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7644,
+            0.7509,
+            0.7679
+          ]
+        },
+        "gbt": {
+          "mean": 0.7838,
+          "std": 0.0137,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7676,
+            0.7825,
+            0.8012
+          ]
+        }
+      },
+      "14B": {
+        "logistic": {
+          "mean": 0.8318,
+          "std": 0.0103,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8199,
+            0.8303,
+            0.8451
+          ]
+        },
+        "gbt": {
+          "mean": 0.8275,
+          "std": 0.0077,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8324,
+            0.8166,
+            0.8334
+          ]
+        }
+      },
+      "Llama-8B": {
+        "logistic": {
+          "mean": 0.8374,
+          "std": 0.0109,
+          "n_seeds": 3,
+          "per_seed": [
+            0.849,
+            0.8403,
+            0.8228
+          ]
+        },
+        "gbt": {
+          "mean": 0.8347,
+          "std": 0.013,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8344,
+            0.8507,
+            0.8189
+          ]
+        }
+      },
+      "Phi4-14B": {
+        "logistic": {
+          "mean": 0.7765,
+          "std": 0.0287,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8171,
+            0.757,
+            0.7554
+          ]
+        },
+        "gbt": {
+          "mean": 0.821,
+          "std": 0.0167,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8379,
+            0.8269,
+            0.7982
+          ]
+        }
+      },
+      "QwQ-32B": {
+        "logistic": {
+          "mean": 0.818,
+          "std": 0.0113,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8029,
+            0.8299,
+            0.8213
+          ]
+        },
+        "gbt": {
+          "mean": 0.8405,
+          "std": 0.0164,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8174,
+            0.854,
+            0.8501
+          ]
+        }
+      },
+      "OLMo-7B": {
+        "logistic": {
+          "mean": 0.8107,
+          "std": 0.0107,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8188,
+            0.8178,
+            0.7956
+          ]
+        },
+        "gbt": {
+          "mean": 0.7999,
+          "std": 0.0108,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8109,
+            0.8036,
+            0.7853
+          ]
+        }
+      },
+      "pooled": {
+        "logistic": {
+          "mean": 0.7794,
+          "std": 0.0052,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7864,
+            0.7778,
+            0.7741
+          ]
+        },
+        "gbt": {
+          "mean": 0.8132,
+          "std": 0.0055,
+          "n_seeds": 3,
+          "per_seed": [
+            0.8151,
+            0.8188,
+            0.8057
+          ]
+        }
+      }
+    },
+    "difficulty_control": {
+      "signals": {
+        "mean": 0.7794,
+        "std": 0.0052,
+        "n_seeds": 3,
+        "per_seed": [
+          0.7864,
+          0.7778,
+          0.7741
+        ]
+      },
+      "difficulty": {
+        "mean": 0.7453,
+        "std": 0.0026,
+        "n_seeds": 3,
+        "per_seed": [
+          0.7417,
+          0.7476,
+          0.7467
+        ]
+      },
+      "residualized": {
+        "mean": 0.766,
+        "std": 0.0048,
+        "n_seeds": 3,
+        "per_seed": [
+          0.7726,
+          0.764,
+          0.7613
+        ]
+      }
+    },
+    "family_transfer_ood_mean": {
+      "mean": 0.5203,
+      "std": 0.0034,
+      "n_seeds": 3,
+      "per_seed": [
+        0.5155,
+        0.5226,
+        0.5228
+      ]
+    },
+    "base_family_transfer": {
+      "Llama": {
+        "mean": 0.8285,
+        "std": 0.004,
+        "n_seeds": 3,
+        "per_seed": [
+          0.832,
+          0.8306,
+          0.8229
+        ]
+      },
+      "OLMo": {
+        "mean": 0.8053,
+        "std": 0.0146,
+        "n_seeds": 3,
+        "per_seed": [
+          0.8164,
+          0.8148,
+          0.7847
+        ]
+      },
+      "Phi": {
+        "mean": 0.653,
+        "std": 0.0128,
+        "n_seeds": 3,
+        "per_seed": [
+          0.6656,
+          0.6578,
+          0.6355
+        ]
+      },
+      "Qwen": {
+        "mean": 0.7739,
+        "std": 0.0069,
+        "n_seeds": 3,
+        "per_seed": [
+          0.7656,
+          0.7737,
+          0.7825
+        ]
+      }
+    },
+    "recipe_transfer_qwen": {
+      "held_out_distill": {
+        "mean": 0.7632,
+        "std": 0.0054,
+        "n_seeds": 3,
+        "per_seed": [
+          0.7696,
+          0.7564,
+          0.7635
+        ]
+      },
+      "held_out_RL": {
+        "mean": 0.799,
+        "std": 0.0185,
+        "n_seeds": 3,
+        "per_seed": [
+          0.7966,
+          0.8228,
+          0.7777
+        ]
+      }
+    },
+    "track_b": {
+      "1.5B": {
+        "mean": 0.8683,
+        "std": 0.0294,
+        "n_seeds": 3,
+        "per_seed": [
+          0.8326,
+          0.9047,
+          0.8676
+        ]
+      },
+      "7B": {
+        "mean": 0.8463,
+        "std": 0.0264,
+        "n_seeds": 3,
+        "per_seed": [
+          0.8179,
+          0.8814,
+          0.8395
+        ]
+      },
+      "14B": {
+        "mean": 0.8761,
+        "std": 0.0267,
+        "n_seeds": 3,
+        "per_seed": [
+          0.8448,
+          0.91,
+          0.8735
+        ]
+      }
+    },
+    "track_c": {
+      "14B": {
+        "agreement_long": {
+          "mean": 0.7544,
+          "std": 0.014,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7403,
+            0.7493,
+            0.7735
+          ]
+        },
+        "combined": {
+          "mean": 0.7976,
+          "std": 0.0306,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7543,
+            0.8179,
+            0.8206
+          ]
+        },
+        "conf_long": {
+          "mean": 0.7402,
+          "std": 0.0341,
+          "n_seeds": 3,
+          "per_seed": [
+            0.6919,
+            0.7653,
+            0.7633
+          ]
+        },
+        "conf_short": {
+          "mean": 0.7137,
+          "std": 0.0643,
+          "n_seeds": 3,
+          "per_seed": [
+            0.6233,
+            0.7681,
+            0.7496
+          ]
+        },
+        "disagreement": {
+          "mean": 0.6083,
+          "std": 0.001,
+          "n_seeds": 3,
+          "per_seed": [
+            0.6086,
+            0.6094,
+            0.6069
+          ]
+        },
+        "sc_entropy_long": {
+          "mean": 0.755,
+          "std": 0.0139,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7416,
+            0.7494,
+            0.7741
+          ]
+        }
+      },
+      "7B": {
+        "agreement_long": {
+          "mean": 0.7701,
+          "std": 0.0092,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7576,
+            0.7794,
+            0.7733
+          ]
+        },
+        "combined": {
+          "mean": 0.7877,
+          "std": 0.0111,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7722,
+            0.798,
+            0.7928
+          ]
+        },
+        "conf_long": {
+          "mean": 0.6995,
+          "std": 0.0082,
+          "n_seeds": 3,
+          "per_seed": [
+            0.6882,
+            0.7029,
+            0.7075
+          ]
+        },
+        "conf_short": {
+          "mean": 0.5647,
+          "std": 0.0143,
+          "n_seeds": 3,
+          "per_seed": [
+            0.5637,
+            0.5828,
+            0.5477
+          ]
+        },
+        "disagreement": {
+          "mean": 0.5506,
+          "std": 0.0131,
+          "n_seeds": 3,
+          "per_seed": [
+            0.5525,
+            0.5655,
+            0.5337
+          ]
+        },
+        "sc_entropy_long": {
+          "mean": 0.7675,
+          "std": 0.0088,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7553,
+            0.7759,
+            0.7712
+          ]
+        }
+      },
+      "Llama-8B": {
+        "agreement_long": {
+          "mean": 0.7923,
+          "std": 0.004,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7979,
+            0.7893,
+            0.7897
+          ]
+        },
+        "combined": {
+          "mean": 0.7995,
+          "std": 0.0044,
+          "n_seeds": 3,
+          "per_seed": [
+            0.805,
+            0.7995,
+            0.7941
+          ]
+        },
+        "conf_long": {
+          "mean": 0.712,
+          "std": 0.016,
+          "n_seeds": 3,
+          "per_seed": [
+            0.6936,
+            0.7327,
+            0.7096
+          ]
+        },
+        "conf_short": {
+          "mean": 0.609,
+          "std": 0.0042,
+          "n_seeds": 3,
+          "per_seed": [
+            0.6046,
+            0.6078,
+            0.6146
+          ]
+        },
+        "disagreement": {
+          "mean": 0.5699,
+          "std": 0.0059,
+          "n_seeds": 3,
+          "per_seed": [
+            0.5634,
+            0.5685,
+            0.5777
+          ]
+        },
+        "sc_entropy_long": {
+          "mean": 0.7862,
+          "std": 0.0032,
+          "n_seeds": 3,
+          "per_seed": [
+            0.7902,
+            0.7862,
+            0.7823
+          ]
+        }
+      }
+    }
+  },
+  "task5_family_aware": {
+    "families": [
+      "counting",
+      "gsm8k",
+      "livecodebench",
+      "logic",
+      "math",
+      "regression",
+      "science_mc",
+      "scienceqa"
+    ],
+    "n_overthink": {
+      "counting": 29,
+      "gsm8k": 131,
+      "livecodebench": 118,
+      "logic": 72,
+      "math": 499,
+      "regression": 2,
+      "science_mc": 938,
+      "scienceqa": 958
+    },
+    "best_method_per_family": {
+      "counting": {
+        "method": "difficulty",
+        "auroc": 0.8056
+      },
+      "gsm8k": {
+        "method": "difficulty",
+        "auroc": 0.9012
+      },
+      "livecodebench": {
+        "method": "mk_hmm_short",
+        "auroc": 0.7044
+      },
+      "logic": {
+        "method": "sc_entropy_short",
+        "auroc": 0.8118
+      },
+      "math": {
+        "method": "sc_entropy_short",
+        "auroc": 0.6767
+      },
+      "regression": {
+        "method": null,
+        "auroc": null
+      },
+      "science_mc": {
+        "method": "difficulty",
+        "auroc": 0.6684
+      },
+      "scienceqa": {
+        "method": "difficulty",
+        "auroc": 0.7941
+      }
+    },
+    "worst_method_per_family": {
+      "counting": {
+        "method": "conf_short",
+        "auroc": 0.4282
+      },
+      "gsm8k": {
+        "method": "think_tokens_short",
+        "auroc": 0.4601
+      },
+      "livecodebench": {
+        "method": "mk_alternatively_short",
+        "auroc": 0.4653
+      },
+      "logic": {
+        "method": "mk_alternatively_short",
+        "auroc": 0.5148
+      },
+      "math": {
+        "method": "difficulty",
+        "auroc": 0.4687
+      },
+      "regression": {
+        "method": null,
+        "auroc": null
+      },
+      "science_mc": {
+        "method": "mk_but_short",
+        "auroc": 0.4766
+      },
+      "scienceqa": {
+        "method": "conf_short",
+        "auroc": 0.493
+      }
+    },
+    "global_per_family": {
+      "counting": 0.3789,
+      "gsm8k": 0.5428,
+      "livecodebench": 0.3994,
+      "logic": 0.7539,
+      "math": 0.6119,
+      "regression": 0.8786,
+      "science_mc": 0.4744,
+      "scienceqa": 0.6648
+    },
+    "pooled": {
+      "specialty": 0.7316,
+      "anti_specialty": 0.4801,
+      "global_pred": 0.5722
+    }
+  }
+}

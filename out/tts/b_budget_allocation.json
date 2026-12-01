@@ -1,0 +1,33 @@
+{
+  "large_model": "32B",
+  "short": 512,
+  "long": 8192,
+  "policies": {
+    "1.5B": {
+      "n": 1558,
+      "n_pred_overthink": 461,
+      "policy_acc": 0.77627567394095,
+      "policy_mean_budget": 5919.548138639281,
+      "always_long_acc": 0.8178353658536586,
+      "always_long_budget": 8192.0,
+      "always_short_acc": 0.6041800385109114,
+      "always_short_budget": 512.0,
+      "oracle_acc": 0.8450738125802311,
+      "tokens_saved_vs_long": 0.2773989088575096,
+      "acc_gap_vs_long": -0.041559691912708585
+    },
+    "7B": {
+      "n": 1558,
+      "n_pred_overthink": 391,
+      "policy_acc": 0.8025513478818999,
+      "policy_mean_budget": 6264.605905006419,
+      "always_long_acc": 0.8178353658536586,
+      "always_long_budget": 8192.0,
+      "always_short_acc": 0.6041800385109114,
+      "always_short_budget": 512.0,
+      "oracle_acc": 0.8450738125802311,
+      "tokens_saved_vs_long": 0.23527759948652116,
+      "acc_gap_vs_long": -0.015284017971758712
+    }
+  }
+}

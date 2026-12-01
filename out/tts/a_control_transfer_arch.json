@@ -1,0 +1,28 @@
+{
+  "models_available": [
+    "14B",
+    "7B",
+    "QwQ-32B"
+  ],
+  "per_heldout": {
+    "14B": {
+      "n_test": 1558,
+      "n_overthink": 64,
+      "ood_auroc": 0.8417628848728246,
+      "difficulty_only_auroc": 0.7094680806559572
+    },
+    "7B": {
+      "n_test": 1558,
+      "n_overthink": 117,
+      "ood_auroc": 0.6594364075280106,
+      "difficulty_only_auroc": 0.6662514754117808
+    },
+    "QwQ-32B": {
+      "n_test": 1558,
+      "n_overthink": 95,
+      "ood_auroc": 0.7238119221498722,
+      "difficulty_only_auroc": 0.7726948951325682
+    }
+  },
+  "in_distribution_auroc": 0.7768015435211
+}

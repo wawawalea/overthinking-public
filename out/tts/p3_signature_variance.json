@@ -1,0 +1,7 @@
+{
+  "within_task_corr": 0.559,
+  "within_model_corr": 0.014,
+  "task_var_share": 0.65,
+  "model_var_share": 0.096,
+  "n_cells": 25
+}

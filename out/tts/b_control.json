@@ -1,0 +1,17 @@
+{
+  "1.5B": {
+    "auroc_smallcurve": 0.7814610973416922,
+    "auroc_difficulty_large": 0.6913149390095737,
+    "auroc_smallcurve_given_difficulty": 0.6926969431889973
+  },
+  "7B": {
+    "auroc_smallcurve": 0.8196864217330029,
+    "auroc_difficulty_large": 0.6913149390095737,
+    "auroc_smallcurve_given_difficulty": 0.7455866987413131
+  },
+  "14B": {
+    "auroc_smallcurve": 0.8150878407931186,
+    "auroc_difficulty_large": 0.6913149390095737,
+    "auroc_smallcurve_given_difficulty": 0.7684186227341206
+  }
+}

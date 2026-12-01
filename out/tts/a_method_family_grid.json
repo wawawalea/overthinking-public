@@ -1,0 +1,230 @@
+{
+  "models": [
+    "7B",
+    "14B",
+    "QwQ-32B"
+  ],
+  "families": [
+    "counting",
+    "gsm8k",
+    "logic",
+    "math",
+    "regression",
+    "science_mc"
+  ],
+  "n_overthink": {
+    "counting": 8,
+    "gsm8k": 27,
+    "logic": 7,
+    "math": 86,
+    "regression": 0,
+    "science_mc": 148
+  },
+  "grid": {
+    "conf_short": {
+      "counting": 0.635,
+      "gsm8k": 0.497,
+      "logic": 0.305,
+      "math": 0.454,
+      "regression": null,
+      "science_mc": 0.45
+    },
+    "sc_entropy_short": {
+      "counting": 0.691,
+      "gsm8k": 0.534,
+      "logic": 0.741,
+      "math": 0.631,
+      "regression": null,
+      "science_mc": 0.489
+    },
+    "agreement_short": {
+      "counting": 0.71,
+      "gsm8k": 0.548,
+      "logic": 0.743,
+      "math": 0.636,
+      "regression": null,
+      "science_mc": 0.463
+    },
+    "think_tokens_short": {
+      "counting": 0.798,
+      "gsm8k": 0.583,
+      "logic": 0.281,
+      "math": 0.453,
+      "regression": null,
+      "science_mc": 0.487
+    },
+    "frac_closed_short": {
+      "counting": 0.835,
+      "gsm8k": 0.593,
+      "logic": 0.282,
+      "math": 0.454,
+      "regression": null,
+      "science_mc": 0.498
+    },
+    "mk_wait_short": {
+      "counting": 0.825,
+      "gsm8k": 0.581,
+      "logic": 0.623,
+      "math": 0.473,
+      "regression": null,
+      "science_mc": 0.554
+    },
+    "mk_but_short": {
+      "counting": 0.764,
+      "gsm8k": 0.298,
+      "logic": 0.3,
+      "math": 0.57,
+      "regression": null,
+      "science_mc": 0.521
+    },
+    "mk_actually_short": {
+      "counting": 0.616,
+      "gsm8k": 0.374,
+      "logic": 0.491,
+      "math": 0.497,
+      "regression": null,
+      "science_mc": 0.548
+    },
+    "mk_hmm_short": {
+      "counting": 0.835,
+      "gsm8k": 0.613,
+      "logic": 0.7,
+      "math": 0.495,
+      "regression": null,
+      "science_mc": 0.448
+    },
+    "mk_alternatively_short": {
+      "counting": 0.5,
+      "gsm8k": 0.628,
+      "logic": 0.63,
+      "math": 0.526,
+      "regression": null,
+      "science_mc": 0.509
+    },
+    "mk_recheck_short": {
+      "counting": 0.784,
+      "gsm8k": 0.662,
+      "logic": 0.627,
+      "math": 0.474,
+      "regression": null,
+      "science_mc": 0.492
+    },
+    "difficulty": {
+      "counting": 0.769,
+      "gsm8k": 0.818,
+      "logic": 0.725,
+      "math": 0.511,
+      "regression": null,
+      "science_mc": 0.443
+    },
+    "ALL=logistic": {
+      "counting": 0.896,
+      "gsm8k": 0.726,
+      "logic": 0.545,
+      "math": 0.654,
+      "regression": null,
+      "science_mc": 0.522
+    },
+    "ALL=GBT": {
+      "counting": 0.827,
+      "gsm8k": 0.706,
+      "logic": 0.693,
+      "math": 0.568,
+      "regression": null,
+      "science_mc": 0.531
+    },
+    "ALL+diff=logistic": {
+      "counting": 0.913,
+      "gsm8k": 0.84,
+      "logic": 0.743,
+      "math": 0.653,
+      "regression": null,
+      "science_mc": 0.519
+    }
+  },
+  "best_method_per_family": {
+    "counting": {
+      "method": "ALL+diff=logistic",
+      "auroc": 0.913
+    },
+    "gsm8k": {
+      "method": "ALL+diff=logistic",
+      "auroc": 0.84
+    },
+    "logic": {
+      "method": "agreement_short",
+      "auroc": 0.743
+    },
+    "math": {
+      "method": "ALL=logistic",
+      "auroc": 0.654
+    },
+    "regression": null,
+    "science_mc": {
+      "method": "mk_wait_short",
+      "auroc": 0.554
+    }
+  },
+  "best_family_per_method": {
+    "conf_short": {
+      "family": "counting",
+      "auroc": 0.635
+    },
+    "sc_entropy_short": {
+      "family": "logic",
+      "auroc": 0.741
+    },
+    "agreement_short": {
+      "family": "logic",
+      "auroc": 0.743
+    },
+    "think_tokens_short": {
+      "family": "counting",
+      "auroc": 0.798
+    },
+    "frac_closed_short": {
+      "family": "counting",
+      "auroc": 0.835
+    },
+    "mk_wait_short": {
+      "family": "counting",
+      "auroc": 0.825
+    },
+    "mk_but_short": {
+      "family": "counting",
+      "auroc": 0.764
+    },
+    "mk_actually_short": {
+      "family": "counting",
+      "auroc": 0.616
+    },
+    "mk_hmm_short": {
+      "family": "counting",
+      "auroc": 0.835
+    },
+    "mk_alternatively_short": {
+      "family": "logic",
+      "auroc": 0.63
+    },
+    "mk_recheck_short": {
+      "family": "counting",
+      "auroc": 0.784
+    },
+    "difficulty": {
+      "family": "gsm8k",
+      "auroc": 0.818
+    },
+    "ALL=logistic": {
+      "family": "counting",
+      "auroc": 0.896
+    },
+    "ALL=GBT": {
+      "family": "counting",
+      "auroc": 0.827
+    },
+    "ALL+diff=logistic": {
+      "family": "counting",
+      "auroc": 0.913
+    }
+  }
+}

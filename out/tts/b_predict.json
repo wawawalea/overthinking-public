@@ -1,0 +1,40 @@
+{
+  "large_model": "32B",
+  "short": 512,
+  "long": 8192,
+  "per_small": {
+    "1.5B": {
+      "n_common": 1558,
+      "n": 1558,
+      "n_overthink_large": 114,
+      "mu_pearson": 0.483927911504682,
+      "mu_spearman": 0.4988685386050208,
+      "auroc_smallcurve": 0.7814610973416922,
+      "auroc_smallcurve_gbt": 0.7334615104242601,
+      "auroc_difficulty_large": 0.6913149390095737,
+      "auroc_smallcurve_given_difficulty": 0.6926969431889973
+    },
+    "7B": {
+      "n_common": 1558,
+      "n": 1558,
+      "n_overthink_large": 114,
+      "mu_pearson": 0.6996900873393067,
+      "mu_spearman": 0.6758686926350485,
+      "auroc_smallcurve": 0.8196864217330029,
+      "auroc_smallcurve_gbt": 0.8382356514555087,
+      "auroc_difficulty_large": 0.6913149390095737,
+      "auroc_smallcurve_given_difficulty": 0.7455866987413131
+    },
+    "14B": {
+      "n_common": 1558,
+      "n": 1558,
+      "n_overthink_large": 114,
+      "mu_pearson": 0.7376369051993334,
+      "mu_spearman": 0.7117681980392522,
+      "auroc_smallcurve": 0.8150878407931186,
+      "auroc_smallcurve_gbt": 0.8586194537590515,
+      "auroc_difficulty_large": 0.6913149390095737,
+      "auroc_smallcurve_given_difficulty": 0.7684186227341206
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "cross_seed_jaccard": {
+    "pooled": 0.2841,
+    "per_family": {
+      "counting": 0.0,
+      "gsm8k": 0.2611,
+      "livecodebench": 0.1031,
+      "logic": 0.0065,
+      "math": 0.1731,
+      "regression": 0.0,
+      "science_mc": 0.4147,
+      "scienceqa": 0.299
+    }
+  },
+  "pooled_label_positives": 554,
+  "binomial_null_rates": {
+    "counting": {
+      "observed_rate": 0.004,
+      "binomial_null_rate": 0.1046,
+      "n": 7200
+    },
+    "gsm8k": {
+      "observed_rate": 0.0182,
+      "binomial_null_rate": 0.1269,
+      "n": 7200
+    },
+    "livecodebench": {
+      "observed_rate": 0.0364,
+      "binomial_null_rate": 0.22,
+      "n": 3240
+    },
+    "logic": {
+      "observed_rate": 0.01,
+      "binomial_null_rate": 0.3342,
+      "n": 7200
+    },
+    "math": {
+      "observed_rate": 0.0495,
+      "binomial_null_rate": 0.2464,
+      "n": 10080
+    },
+    "regression": {
+      "observed_rate": 0.0003,
+      "binomial_null_rate": 0.3301,
+      "n": 7200
+    },
+    "science_mc": {
+      "observed_rate": 0.2632,
+      "binomial_null_rate": 0.256,
+      "n": 3564
+    },
+    "scienceqa": {
+      "observed_rate": 0.1331,
+      "binomial_null_rate": 0.1326,
+      "n": 7200
+    }
+  },
+  "heldout_mu_of_flagged": {
+    "counting": {
+      "heldout_mu_flagged": 0.0582,
+      "baseline_mu": 0.0464,
+      "n_flagged_obs": 58
+    },
+    "gsm8k": {
+      "heldout_mu_flagged": -0.1422,
+      "baseline_mu": 0.109,
+      "n_flagged_obs": 262
+    },
+    "livecodebench": {
+      "heldout_mu_flagged": 0.035,
+      "baseline_mu": 0.1894,
+      "n_flagged_obs": 236
+    },
+    "logic": {
+      "heldout_mu_flagged": 0.474,
+      "baseline_mu": 0.5139,
+      "n_flagged_obs": 144
+    },
+    "math": {
+      "heldout_mu_flagged": -0.0273,
+      "baseline_mu": 0.3385,
+      "n_flagged_obs": 998
+    },
+    "regression": {
+      "heldout_mu_flagged": 0.8125,
+      "baseline_mu": 0.5657,
+      "n_flagged_obs": 4
+    },
+    "science_mc": {
+      "heldout_mu_flagged": -0.2078,
+      "baseline_mu": 0.0694,
+      "n_flagged_obs": 1876
+    },
+    "scienceqa": {
+      "heldout_mu_flagged": -0.0836,
+      "baseline_mu": 0.0053,
+      "n_flagged_obs": 1916
+    }
+  },
+  "fisher_bh_fdr": {
+    "n_instances_tested": 17628,
+    "n_sig_total": 95,
+    "samples_per_budget": 24,
+    "per_family_sig": {
+      "counting": 0,
+      "gsm8k": 7,
+      "livecodebench": 0,
+      "logic": 0,
+      "math": 5,
+      "regression": 0,
+      "science_mc": 68,
+      "scienceqa": 15
+    }
+  },
+  "transfer_on_pooled_label": {
+    "x_task_per_family": {
+      "gsm8k": 0.6612,
+      "livecodebench": 0.3774,
+      "math": 0.5784,
+      "science_mc": 0.5056,
+      "scienceqa": 0.68
+    },
+    "x_task_mean": 0.5605,
+    "x_model_per_base": {
+      "Llama": 0.9012,
+      "OLMo": 0.8397,
+      "Phi": 0.789,
+      "Qwen": 0.8493
+    },
+    "x_model_mean": 0.8448
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "labels": [
+    "k8",
+    "k24_strict"
+  ],
+  "results": {
+    "k8": {
+      "counting": {
+        "n": 7200,
+        "n_pos": 29,
+        "signal_auroc": 0.6652,
+        "model_prior_auroc": 0.7395,
+        "model_prior_oof_auroc": 0.6837,
+        "signals_plus_model_auroc": 0.7752,
+        "per_model_rate_spread_pp": 1.08
+      },
+      "gsm8k": {
+        "n": 7200,
+        "n_pos": 131,
+        "signal_auroc": 0.762,
+        "model_prior_auroc": 0.5771,
+        "model_prior_oof_auroc": 0.529,
+        "signals_plus_model_auroc": 0.8268,
+        "per_model_rate_spread_pp": 1.75
+      },
+      "livecodebench": {
+        "n": 3240,
+        "n_pos": 118,
+        "signal_auroc": 0.73,
+        "model_prior_auroc": 0.8181,
+        "model_prior_oof_auroc": 0.802,
+        "signals_plus_model_auroc": 0.816,
+        "per_model_rate_spread_pp": 13.15
+      },
+      "logic": {
+        "n": 7200,
+        "n_pos": 72,
+        "signal_auroc": 0.8601,
+        "model_prior_auroc": 0.7666,
+        "model_prior_oof_auroc": 0.7478,
+        "signals_plus_model_auroc": 0.8919,
+        "per_model_rate_spread_pp": 2.58
+      },
+      "math": {
+        "n": 10080,
+        "n_pos": 499,
+        "signal_auroc": 0.7046,
+        "model_prior_auroc": 0.5617,
+        "model_prior_oof_auroc": 0.5455,
+        "signals_plus_model_auroc": 0.703,
+        "per_model_rate_spread_pp": 2.98
+      },
+      "regression": {
+        "n": 7200,
+        "n_pos": 2,
+        "signal_auroc": 0.9836,
+        "model_prior_auroc": 0.8334,
+        "model_prior_oof_auroc": 0.4154,
+        "signals_plus_model_auroc": 0.9829,
+        "per_model_rate_spread_pp": 0.08
+      },
+      "science_mc": {
+        "n": 3564,
+        "n_pos": 938,
+        "signal_auroc": 0.5397,
+        "model_prior_auroc": 0.5569,
+        "model_prior_oof_auroc": 0.5414,
+        "signals_plus_model_auroc": 0.5506,
+        "per_model_rate_spread_pp": 12.12
+      },
+      "scienceqa": {
+        "n": 7200,
+        "n_pos": 958,
+        "signal_auroc": 0.7814,
+        "model_prior_auroc": 0.6186,
+        "model_prior_oof_auroc": 0.6108,
+        "signals_plus_model_auroc": 0.7993,
+        "per_model_rate_spread_pp": 15.0
+      }
+    },
+    "k24_strict": {
+      "counting": {
+        "n": 2400,
+        "n_pos": 0,
+        "signal_auroc": "insufficient",
+        "model_prior_auroc": "insufficient",
+        "model_prior_oof_auroc": "insufficient",
+        "signals_plus_model_auroc": "insufficient",
+        "per_model_rate_spread_pp": 0.0
+      },
+      "gsm8k": {
+        "n": 2400,
+        "n_pos": 22,
+        "signal_auroc": 0.8011,
+        "model_prior_auroc": 0.6147,
+        "model_prior_oof_auroc": 0.4334,
+        "signals_plus_model_auroc": 0.8134,
+        "per_model_rate_spread_pp": 1.0
+      },
+      "livecodebench": {
+        "n": 1080,
+        "n_pos": 6,
+        "signal_auroc": 0.7157,
+        "model_prior_auroc": 0.8352,
+        "model_prior_oof_auroc": 0.7637,
+        "signals_plus_model_auroc": 0.8338,
+        "per_model_rate_spread_pp": 1.67
+      },
+      "logic": {
+        "n": 2400,
+        "n_pos": 0,
+        "signal_auroc": "insufficient",
+        "model_prior_auroc": "insufficient",
+        "model_prior_oof_auroc": "insufficient",
+        "signals_plus_model_auroc": "insufficient",
+        "per_model_rate_spread_pp": 0.0
+      },
+      "math": {
+        "n": 3360,
+        "n_pos": 68,
+        "signal_auroc": 0.6215,
+        "model_prior_auroc": 0.5851,
+        "model_prior_oof_auroc": 0.5252,
+        "signals_plus_model_auroc": 0.5882,
+        "per_model_rate_spread_pp": 1.79
+      },
+      "regression": {
+        "n": 2400,
+        "n_pos": 0,
+        "signal_auroc": "insufficient",
+        "model_prior_auroc": "insufficient",
+        "model_prior_oof_auroc": "insufficient",
+        "signals_plus_model_auroc": "insufficient",
+        "per_model_rate_spread_pp": 0.0
+      },
+      "science_mc": {
+        "n": 1188,
+        "n_pos": 281,
+        "signal_auroc": 0.5344,
+        "model_prior_auroc": 0.5703,
+        "model_prior_oof_auroc": 0.5371,
+        "signals_plus_model_auroc": 0.5305,
+        "per_model_rate_spread_pp": 12.12
+      },
+      "scienceqa": {
+        "n": 2400,
+        "n_pos": 177,
+        "signal_auroc": 0.8353,
+        "model_prior_auroc": 0.656,
+        "model_prior_oof_auroc": 0.6151,
+        "signals_plus_model_auroc": 0.8524,
+        "per_model_rate_spread_pp": 11.25
+      }
+    }
+  },
+  "families_model_prior_ge_signal": {
+    "k8": [
+      "counting",
+      "livecodebench",
+      "science_mc"
+    ],
+    "k24_strict": [
+      "livecodebench",
+      "science_mc"
+    ]
+  }
+}

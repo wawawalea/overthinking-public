@@ -1,0 +1,34 @@
+{
+  "table": {
+    "A: short-budget \u2192 same model overthink": {
+      "in_dist": 0.7794,
+      "x_model": 0.8285,
+      "x_task": 0.5203
+    },
+    "B: small model \u2192 large model overthink": {
+      "in_dist": 0.837,
+      "x_model": "intrinsic",
+      "x_task": 0.548
+    },
+    "C: self-measurement \u2192 answer is wrong": {
+      "in_dist": 0.807,
+      "x_model": 0.811,
+      "x_task": 0.722
+    }
+  },
+  "B_detail": {
+    "1.5B->QwQ-32B": {
+      "in_dist": 0.837,
+      "x_task": 0.548
+    },
+    "7B->QwQ-32B": {
+      "in_dist": 0.817,
+      "x_task": 0.403
+    },
+    "7B->14B": {
+      "in_dist": 0.805,
+      "x_task": 0.505
+    }
+  },
+  "C_signal_flips": "4/5"
+}

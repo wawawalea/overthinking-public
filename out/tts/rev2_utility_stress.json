@@ -1,0 +1,393 @@
+{
+  "gate5_reproduction": {
+    "behavioral_global_acc50": 0.7589,
+    "confidence_per_model_acc50": 0.6636,
+    "tol": 0.005,
+    "passed": true
+  },
+  "slice_defs": {
+    "stress_models": [
+      "7B",
+      "Llama-8B",
+      "OLMo-7B",
+      "Phi4-14B"
+    ],
+    "stress_families": [
+      "science_mc",
+      "scienceqa"
+    ],
+    "low": "complement of stress within Track-A"
+  },
+  "slices": {
+    "full": {
+      "n_rows_per_seed": 17628,
+      "overthink_rate_pooled": 0.0519,
+      "anchors": {
+        "acc_long": 0.8703,
+        "acc_short": 0.6207,
+        "tok_long": 1687.9285,
+        "tok_short": 471.1833
+      },
+      "acc_points": {
+        "confidence_per_model": {
+          "acc@40": 0.6361,
+          "acc@50": 0.6636,
+          "acc@60": 0.7093,
+          "acc@70": 0.7603
+        },
+        "confidence_per_task": {
+          "acc@40": 0.6563,
+          "acc@50": 0.6892,
+          "acc@60": 0.724,
+          "acc@70": 0.7597
+        },
+        "behavioral_per_task": {
+          "acc@40": 0.6749,
+          "acc@50": 0.7181,
+          "acc@60": 0.7568,
+          "acc@70": 0.7918
+        },
+        "behavioral_per_model": {
+          "acc@40": 0.6803,
+          "acc@50": 0.7323,
+          "acc@60": 0.7814,
+          "acc@70": 0.8215
+        },
+        "behavioral_global": {
+          "acc@40": 0.7064,
+          "acc@50": 0.7589,
+          "acc@60": 0.7954,
+          "acc@70": 0.8261
+        },
+        "per_task_fit_global_thresh": {
+          "acc@40": 0.733,
+          "acc@50": 0.775,
+          "acc@60": 0.7986,
+          "acc@70": 0.8247
+        },
+        "cheap_difficulty_deployable": {
+          "acc@40": 0.663,
+          "acc@50": 0.7142,
+          "acc@60": 0.7631,
+          "acc@70": 0.8062
+        },
+        "cheap_difficulty_leaky": {
+          "acc@40": 0.651,
+          "acc@50": 0.6875,
+          "acc@60": 0.7503,
+          "acc@70": 0.8084
+        },
+        "oracle": {
+          "acc@40": 0.7084,
+          "acc@50": 0.777,
+          "acc@60": 0.8298,
+          "acc@70": 0.8602
+        }
+      },
+      "summary": {
+        "confidence_per_model": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 1.0
+        },
+        "confidence_per_task": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 1.0
+        },
+        "behavioral_per_task": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 1.0
+        },
+        "behavioral_per_model": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 1.0
+        },
+        "behavioral_global": {
+          "peak_acc": 0.8706,
+          "iso_acc_compute_frac": 0.9666
+        },
+        "per_task_fit_global_thresh": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 1.0
+        },
+        "cheap_difficulty_deployable": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 0.999
+        },
+        "cheap_difficulty_leaky": {
+          "peak_acc": 0.8703,
+          "iso_acc_compute_frac": 1.0
+        },
+        "oracle": {
+          "peak_acc": 0.8773,
+          "iso_acc_compute_frac": 0.7726
+        }
+      },
+      "oracle_iso_acc_compute_frac": 0.7726,
+      "oracle_peak_acc": 0.8773,
+      "accuracy_ceiling_always_long": 0.8703,
+      "accuracy_floor_always_short": 0.6207,
+      "models": [
+        "14B",
+        "7B",
+        "Llama-8B",
+        "OLMo-7B",
+        "Phi4-14B",
+        "QwQ-32B"
+      ],
+      "families": [
+        "counting",
+        "gsm8k",
+        "livecodebench",
+        "logic",
+        "math",
+        "regression",
+        "science_mc",
+        "scienceqa"
+      ]
+    },
+    "stress": {
+      "n_rows_per_seed": 2392,
+      "overthink_rate_pooled": 0.1656,
+      "anchors": {
+        "acc_long": 0.717,
+        "acc_short": 0.6785,
+        "tok_long": 1793.7616,
+        "tok_short": 461.8615
+      },
+      "acc_points": {
+        "confidence_per_model": {
+          "acc@40": 0.6826,
+          "acc@50": 0.6872,
+          "acc@60": 0.6937,
+          "acc@70": 0.7029
+        },
+        "confidence_per_task": {
+          "acc@40": 0.6863,
+          "acc@50": 0.6903,
+          "acc@60": 0.6968,
+          "acc@70": 0.7025
+        },
+        "behavioral_per_task": {
+          "acc@40": 0.6863,
+          "acc@50": 0.6922,
+          "acc@60": 0.6982,
+          "acc@70": 0.7038
+        },
+        "behavioral_per_model": {
+          "acc@40": 0.6861,
+          "acc@50": 0.6931,
+          "acc@60": 0.6997,
+          "acc@70": 0.7062
+        },
+        "behavioral_global": {
+          "acc@40": 0.6829,
+          "acc@50": 0.6921,
+          "acc@60": 0.7005,
+          "acc@70": 0.7068
+        },
+        "per_task_fit_global_thresh": {
+          "acc@40": 0.6824,
+          "acc@50": 0.6896,
+          "acc@60": 0.6961,
+          "acc@70": 0.7033
+        },
+        "cheap_difficulty_deployable": {
+          "acc@40": 0.6848,
+          "acc@50": 0.6913,
+          "acc@60": 0.697,
+          "acc@70": 0.7044
+        },
+        "cheap_difficulty_leaky": {
+          "acc@40": 0.6906,
+          "acc@50": 0.7042,
+          "acc@60": 0.7156,
+          "acc@70": 0.7227
+        },
+        "oracle": {
+          "acc@40": 0.721,
+          "acc@50": 0.7336,
+          "acc@60": 0.7378,
+          "acc@70": 0.7388
+        }
+      },
+      "summary": {
+        "confidence_per_model": {
+          "peak_acc": 0.7179,
+          "iso_acc_compute_frac": 0.9381
+        },
+        "confidence_per_task": {
+          "peak_acc": 0.7209,
+          "iso_acc_compute_frac": 0.8645
+        },
+        "behavioral_per_task": {
+          "peak_acc": 0.7171,
+          "iso_acc_compute_frac": 0.9917
+        },
+        "behavioral_per_model": {
+          "peak_acc": 0.7173,
+          "iso_acc_compute_frac": 0.99
+        },
+        "behavioral_global": {
+          "peak_acc": 0.7175,
+          "iso_acc_compute_frac": 0.9655
+        },
+        "per_task_fit_global_thresh": {
+          "peak_acc": 0.717,
+          "iso_acc_compute_frac": 1.0
+        },
+        "cheap_difficulty_deployable": {
+          "peak_acc": 0.7188,
+          "iso_acc_compute_frac": 0.8721
+        },
+        "cheap_difficulty_leaky": {
+          "peak_acc": 0.7293,
+          "iso_acc_compute_frac": 0.631
+        },
+        "oracle": {
+          "peak_acc": 0.7398,
+          "iso_acc_compute_frac": 0.3886
+        }
+      },
+      "oracle_iso_acc_compute_frac": 0.3886,
+      "oracle_peak_acc": 0.7398,
+      "accuracy_ceiling_always_long": 0.717,
+      "accuracy_floor_always_short": 0.6785,
+      "models": [
+        "7B",
+        "Llama-8B",
+        "OLMo-7B",
+        "Phi4-14B"
+      ],
+      "families": [
+        "science_mc",
+        "scienceqa"
+      ]
+    },
+    "low": {
+      "n_rows_per_seed": 15236,
+      "overthink_rate_pooled": 0.0341,
+      "anchors": {
+        "acc_long": 0.8944,
+        "acc_short": 0.6116,
+        "tok_long": 1671.313,
+        "tok_short": 472.6468
+      },
+      "acc_points": {
+        "confidence_per_model": {
+          "acc@40": 0.6343,
+          "acc@50": 0.6724,
+          "acc@60": 0.7268,
+          "acc@70": 0.7802
+        },
+        "confidence_per_task": {
+          "acc@40": 0.6511,
+          "acc@50": 0.6881,
+          "acc@60": 0.7274,
+          "acc@70": 0.7669
+        },
+        "behavioral_per_task": {
+          "acc@40": 0.6705,
+          "acc@50": 0.7201,
+          "acc@60": 0.7649,
+          "acc@70": 0.804
+        },
+        "behavioral_per_model": {
+          "acc@40": 0.667,
+          "acc@50": 0.7208,
+          "acc@60": 0.77,
+          "acc@70": 0.8159
+        },
+        "behavioral_global": {
+          "acc@40": 0.7002,
+          "acc@50": 0.7568,
+          "acc@60": 0.7951,
+          "acc@70": 0.8273
+        },
+        "per_task_fit_global_thresh": {
+          "acc@40": 0.7291,
+          "acc@50": 0.7737,
+          "acc@60": 0.8018,
+          "acc@70": 0.8317
+        },
+        "cheap_difficulty_deployable": {
+          "acc@40": 0.6597,
+          "acc@50": 0.716,
+          "acc@60": 0.7693,
+          "acc@70": 0.8168
+        },
+        "cheap_difficulty_leaky": {
+          "acc@40": 0.6457,
+          "acc@50": 0.6868,
+          "acc@60": 0.7558,
+          "acc@70": 0.8225
+        },
+        "oracle": {
+          "acc@40": 0.6962,
+          "acc@50": 0.7685,
+          "acc@60": 0.8292,
+          "acc@70": 0.871
+        }
+      },
+      "summary": {
+        "confidence_per_model": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "confidence_per_task": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "behavioral_per_task": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "behavioral_per_model": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "behavioral_global": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "per_task_fit_global_thresh": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "cheap_difficulty_deployable": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 0.9984
+        },
+        "cheap_difficulty_leaky": {
+          "peak_acc": 0.8944,
+          "iso_acc_compute_frac": 1.0
+        },
+        "oracle": {
+          "peak_acc": 0.899,
+          "iso_acc_compute_frac": 0.8502
+        }
+      },
+      "oracle_iso_acc_compute_frac": 0.8502,
+      "oracle_peak_acc": 0.899,
+      "accuracy_ceiling_always_long": 0.8944,
+      "accuracy_floor_always_short": 0.6116,
+      "models": [
+        "14B",
+        "7B",
+        "Llama-8B",
+        "OLMo-7B",
+        "Phi4-14B",
+        "QwQ-32B"
+      ],
+      "families": [
+        "counting",
+        "gsm8k",
+        "livecodebench",
+        "logic",
+        "math",
+        "regression",
+        "science_mc",
+        "scienceqa"
+      ]
+    }
+  }
+}

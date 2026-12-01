@@ -1,0 +1,51 @@
+{
+  "models": [
+    "7B",
+    "14B"
+  ],
+  "n": 3116,
+  "families": [
+    "counting",
+    "gsm8k",
+    "logic",
+    "math",
+    "regression",
+    "science_mc"
+  ],
+  "in_distribution_auroc": 0.7865351492277428,
+  "ood_auroc_pooled": 0.7262436181030959,
+  "ood_auroc_mean": 0.5904214579607263,
+  "per_family": {
+    "counting": {
+      "n_test": 300,
+      "n_overthink": 8,
+      "auroc_ood": 0.4139554794520548
+    },
+    "gsm8k": {
+      "n_test": 500,
+      "n_overthink": 24,
+      "auroc_ood": 0.6411939775910364
+    },
+    "logic": {
+      "n_test": 500,
+      "n_overthink": 7,
+      "auroc_ood": 0.6882063170095625
+    },
+    "math": {
+      "n_test": 1120,
+      "n_overthink": 50,
+      "auroc_ood": 0.6624485981308412
+    },
+    "regression": {
+      "n_test": 300,
+      "n_overthink": 0,
+      "auroc_ood": NaN,
+      "note": "degenerate train/test labels"
+    },
+    "science_mc": {
+      "n_test": 396,
+      "n_overthink": 92,
+      "auroc_ood": 0.5463029176201373
+    }
+  }
+}

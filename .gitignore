@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+figs_rev/
+figures/*.pdf
+figures/*.png
+figures/*.svg
+figures/supp_tables.tex
+figures/generated/*.tex
+data/tts/gen*/

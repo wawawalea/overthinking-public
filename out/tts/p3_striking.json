@@ -1,0 +1,207 @@
+{
+  "transfer_axes": {
+    "task_per_family": {
+      "counting": 0.375,
+      "gsm8k": 0.502,
+      "livecodebench": 0.345,
+      "logic": 0.729,
+      "math": 0.556,
+      "regression": null,
+      "science_mc": 0.49,
+      "scienceqa": 0.645
+    },
+    "base_per_family": {
+      "Llama": 0.829,
+      "OLMo": 0.805,
+      "Phi": 0.653,
+      "Qwen": 0.774
+    },
+    "task_mean": 0.52,
+    "base_mean": 0.765,
+    "in_distribution": 0.779
+  },
+  "sign_flip": {
+    "families": [
+      "counting",
+      "gsm8k",
+      "livecodebench",
+      "logic",
+      "math",
+      "regression",
+      "science_mc",
+      "scienceqa"
+    ],
+    "n_flip": 11,
+    "matrix": {
+      "conf_short": {
+        "counting": 0.489,
+        "gsm8k": 0.385,
+        "livecodebench": 0.669,
+        "logic": 0.602,
+        "math": 0.583,
+        "regression": null,
+        "science_mc": 0.539,
+        "scienceqa": 0.502
+      },
+      "sc_entropy_short": {
+        "counting": 0.61,
+        "gsm8k": 0.671,
+        "livecodebench": 0.513,
+        "logic": 0.18,
+        "math": 0.32,
+        "regression": null,
+        "science_mc": 0.509,
+        "scienceqa": 0.617
+      },
+      "agreement_short": {
+        "counting": 0.38,
+        "gsm8k": 0.322,
+        "livecodebench": 0.493,
+        "logic": 0.823,
+        "math": 0.676,
+        "regression": null,
+        "science_mc": 0.49,
+        "scienceqa": 0.384
+      },
+      "think_tokens_short": {
+        "counting": 0.489,
+        "gsm8k": 0.536,
+        "livecodebench": 0.459,
+        "logic": 0.418,
+        "math": 0.485,
+        "regression": null,
+        "science_mc": 0.499,
+        "scienceqa": 0.693
+      },
+      "frac_closed_short": {
+        "counting": 0.533,
+        "gsm8k": 0.471,
+        "livecodebench": 0.539,
+        "logic": 0.581,
+        "math": 0.515,
+        "regression": null,
+        "science_mc": 0.5,
+        "scienceqa": 0.302
+      },
+      "mk_wait_short": {
+        "counting": 0.441,
+        "gsm8k": 0.602,
+        "livecodebench": 0.32,
+        "logic": 0.556,
+        "math": 0.551,
+        "regression": null,
+        "science_mc": 0.489,
+        "scienceqa": 0.715
+      },
+      "mk_but_short": {
+        "counting": 0.476,
+        "gsm8k": 0.643,
+        "livecodebench": 0.614,
+        "logic": 0.554,
+        "math": 0.524,
+        "regression": null,
+        "science_mc": 0.509,
+        "scienceqa": 0.611
+      },
+      "mk_actually_short": {
+        "counting": 0.447,
+        "gsm8k": 0.599,
+        "livecodebench": 0.662,
+        "logic": 0.409,
+        "math": 0.452,
+        "regression": null,
+        "science_mc": 0.452,
+        "scienceqa": 0.586
+      },
+      "mk_hmm_short": {
+        "counting": 0.497,
+        "gsm8k": 0.524,
+        "livecodebench": 0.294,
+        "logic": 0.373,
+        "math": 0.514,
+        "regression": null,
+        "science_mc": 0.511,
+        "scienceqa": 0.62
+      },
+      "mk_alternatively_short": {
+        "counting": 0.46,
+        "gsm8k": 0.518,
+        "livecodebench": 0.522,
+        "logic": 0.475,
+        "math": 0.541,
+        "regression": null,
+        "science_mc": 0.5,
+        "scienceqa": 0.688
+      },
+      "mk_recheck_short": {
+        "counting": 0.394,
+        "gsm8k": 0.387,
+        "livecodebench": 0.503,
+        "logic": 0.621,
+        "math": 0.578,
+        "regression": null,
+        "science_mc": 0.493,
+        "scienceqa": 0.478
+      }
+    }
+  },
+  "calib_budget": {
+    "usable_tasks": [
+      "gsm8k",
+      "livecodebench",
+      "logic",
+      "math",
+      "science_mc",
+      "scienceqa"
+    ],
+    "order": [
+      "gsm8k",
+      "scienceqa",
+      "math",
+      "logic",
+      "science_mc",
+      "livecodebench"
+    ],
+    "specialist": {
+      "gsm8k": 0.648,
+      "livecodebench": 0.524,
+      "logic": 0.753,
+      "math": 0.657,
+      "science_mc": 0.479,
+      "scienceqa": 0.686
+    },
+    "global_": {
+      "gsm8k": 0.57,
+      "livecodebench": 0.549,
+      "logic": 0.735,
+      "math": 0.634,
+      "science_mc": 0.484,
+      "scienceqa": 0.64
+    },
+    "gain": {
+      "gsm8k": 0.078,
+      "livecodebench": -0.026,
+      "logic": 0.018,
+      "math": 0.022,
+      "science_mc": -0.004,
+      "scienceqa": 0.046
+    },
+    "positives": {
+      "gsm8k": 92,
+      "livecodebench": 102,
+      "logic": 54,
+      "math": 499,
+      "science_mc": 938,
+      "scienceqa": 958
+    },
+    "curve": [
+      0.5794,
+      0.5822,
+      0.5988,
+      0.603,
+      0.6034,
+      0.6019,
+      0.6009
+    ]
+  }
+}

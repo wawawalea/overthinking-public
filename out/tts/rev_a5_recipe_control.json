@@ -1,0 +1,62 @@
+{
+  "groups": {
+    "R1distill": [
+      "14B",
+      "7B",
+      "Llama-8B"
+    ],
+    "independent": [
+      "OLMo-7B",
+      "Phi4-14B",
+      "QwQ-32B"
+    ]
+  },
+  "r1_to_independent": {
+    "OLMo-7B": {
+      "mean": 0.8095,
+      "std": 0.0136,
+      "n": 3
+    },
+    "Phi4-14B": {
+      "mean": 0.6391,
+      "std": 0.0106,
+      "n": 3
+    },
+    "QwQ-32B": {
+      "mean": 0.8077,
+      "std": 0.0152,
+      "n": 3
+    }
+  },
+  "independent_to_r1": {
+    "14B": {
+      "mean": 0.8014,
+      "std": 0.0075,
+      "n": 3
+    },
+    "7B": {
+      "mean": 0.7465,
+      "std": 0.0113,
+      "n": 3
+    },
+    "Llama-8B": {
+      "mean": 0.8072,
+      "std": 0.0167,
+      "n": 3
+    }
+  },
+  "qwq_olmo_directed": {
+    "QwQ->OLMo": {
+      "mean": 0.8048,
+      "std": 0.0128,
+      "n": 3
+    },
+    "OLMo->QwQ": {
+      "mean": 0.8063,
+      "std": 0.0085,
+      "n": 3
+    }
+  },
+  "r1_to_indep_mean": 0.7521,
+  "_note": "5/8 models are R1 distills; this tests whether 'transfers across models' is really 'transfers across R1 recipe variants'. R1-only -> QwQ/OLMo (disjoint recipe) and the QwQ<->OLMo pair (disjoint base AND recipe) show recipe sharing adds ~nothing; the ~0.75 vs 0.52 asymmetry survives, with Phi the outlier."
+}

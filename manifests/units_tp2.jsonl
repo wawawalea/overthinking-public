@@ -1,0 +1,13 @@
+{"priority": 2, "model": "32B", "family": "counting", "shard": 0, "nshards": 2, "budgets": "subset", "subset_size": 50}
+{"priority": 2, "model": "32B", "family": "counting", "shard": 1, "nshards": 2, "budgets": "subset", "subset_size": 50}
+{"priority": 2, "model": "32B", "family": "gsm8k", "shard": 0, "nshards": 2, "budgets": "subset", "subset_size": 60}
+{"priority": 2, "model": "32B", "family": "gsm8k", "shard": 1, "nshards": 2, "budgets": "subset", "subset_size": 60}
+{"priority": 2, "model": "32B", "family": "logic", "shard": 0, "nshards": 2, "budgets": "subset", "subset_size": 60}
+{"priority": 2, "model": "32B", "family": "logic", "shard": 1, "nshards": 2, "budgets": "subset", "subset_size": 60}
+{"priority": 2, "model": "32B", "family": "math", "shard": 0, "nshards": 3, "budgets": "subset", "subset_size": 120}
+{"priority": 2, "model": "32B", "family": "math", "shard": 1, "nshards": 3, "budgets": "subset", "subset_size": 120}
+{"priority": 2, "model": "32B", "family": "math", "shard": 2, "nshards": 3, "budgets": "subset", "subset_size": 120}
+{"priority": 2, "model": "32B", "family": "regression", "shard": 0, "nshards": 2, "budgets": "subset", "subset_size": 50}
+{"priority": 2, "model": "32B", "family": "regression", "shard": 1, "nshards": 2, "budgets": "subset", "subset_size": 50}
+{"priority": 2, "model": "32B", "family": "science_mc", "shard": 0, "nshards": 2, "budgets": "subset", "subset_size": 60}
+{"priority": 2, "model": "32B", "family": "science_mc", "shard": 1, "nshards": 2, "budgets": "subset", "subset_size": 60}

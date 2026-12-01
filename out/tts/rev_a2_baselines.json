@@ -1,0 +1,46 @@
+{
+  "task_identity_auroc_pooled": 0.8326,
+  "within_task_indist": {
+    "counting": {
+      "auroc": 0.6652,
+      "n_pos": 29,
+      "n": 7200
+    },
+    "gsm8k": {
+      "auroc": 0.762,
+      "n_pos": 131,
+      "n": 7200
+    },
+    "livecodebench": {
+      "auroc": 0.73,
+      "n_pos": 118,
+      "n": 3240
+    },
+    "logic": {
+      "auroc": 0.8601,
+      "n_pos": 72,
+      "n": 7200
+    },
+    "math": {
+      "auroc": 0.7046,
+      "n_pos": 499,
+      "n": 10080
+    },
+    "regression": {
+      "auroc": 0.9836,
+      "n_pos": 2,
+      "n": 7200
+    },
+    "science_mc": {
+      "auroc": 0.5397,
+      "n_pos": 938,
+      "n": 3564
+    },
+    "scienceqa": {
+      "auroc": 0.7814,
+      "n_pos": 958,
+      "n": 7200
+    }
+  },
+  "signals_plus_taskonehot_pooled": 0.8507
+}

@@ -1,0 +1,172 @@
+{
+  "models": [
+    "7B",
+    "14B"
+  ],
+  "families": [
+    "counting",
+    "gsm8k",
+    "logic",
+    "math",
+    "regression",
+    "science_mc"
+  ],
+  "univariate_auroc_by_family": {
+    "conf_short": {
+      "counting": 0.646832191780822,
+      "gsm8k": 0.56031162464986,
+      "logic": 0.3752535496957403,
+      "math": 0.5886915887850467,
+      "regression": NaN,
+      "science_mc": 0.4893092105263158
+    },
+    "sc_entropy_short": {
+      "counting": 0.7855308219178081,
+      "gsm8k": 0.5608368347338936,
+      "logic": 0.20226021443059977,
+      "math": 0.31958878504672894,
+      "regression": NaN,
+      "science_mc": 0.5139266304347826
+    },
+    "agreement_short": {
+      "counting": 0.20205479452054792,
+      "gsm8k": 0.43049719887955185,
+      "logic": 0.8065778035352072,
+      "math": 0.6782990654205607,
+      "regression": NaN,
+      "science_mc": 0.4877359839816934
+    },
+    "think_tokens_short": {
+      "counting": 0.3084332191780822,
+      "gsm8k": 0.4267331932773109,
+      "logic": 0.4574036511156187,
+      "math": 0.49899065420560745,
+      "regression": NaN,
+      "science_mc": 0.5021095537757437
+    },
+    "frac_closed_short": {
+      "counting": 0.7602739726027398,
+      "gsm8k": 0.6296831232492998,
+      "logic": 0.5425963488843814,
+      "math": 0.5018785046728972,
+      "regression": NaN,
+      "science_mc": 0.49771167048054926
+    },
+    "mk_wait_short": {
+      "counting": 0.24315068493150682,
+      "gsm8k": 0.4227941176470588,
+      "logic": 0.3703274413213561,
+      "math": 0.5070093457943925,
+      "regression": NaN,
+      "science_mc": 0.5786434496567505
+    },
+    "mk_but_short": {
+      "counting": 0.3167808219178082,
+      "gsm8k": 0.4806985294117647,
+      "logic": 0.4681251811069255,
+      "math": 0.5788317757009346,
+      "regression": NaN,
+      "science_mc": 0.49227688787185353
+    },
+    "mk_actually_short": {
+      "counting": 0.4280821917808219,
+      "gsm8k": 0.5462622549019608,
+      "logic": 0.7279049550854825,
+      "math": 0.5226261682242992,
+      "regression": NaN,
+      "science_mc": 0.5611949370709381
+    },
+    "mk_hmm_short": {
+      "counting": 0.2397260273972603,
+      "gsm8k": 0.3856792717086835,
+      "logic": 0.39814546508258475,
+      "math": 0.4342149532710281,
+      "regression": NaN,
+      "science_mc": 0.5214888443935928
+    },
+    "mk_alternatively_short": {
+      "counting": 0.4828767123287671,
+      "gsm8k": 0.41876750700280113,
+      "logic": 0.3643871341640104,
+      "math": 0.5244485981308411,
+      "regression": NaN,
+      "science_mc": 0.5250643592677345
+    },
+    "mk_recheck_short": {
+      "counting": 0.2482876712328767,
+      "gsm8k": 0.3278623949579832,
+      "logic": 0.6766154737757172,
+      "math": 0.4960560747663551,
+      "regression": NaN,
+      "science_mc": 0.48301630434782616
+    }
+  },
+  "flip_summary": {
+    "conf_short": {
+      "min": 0.3752535496957403,
+      "max": 0.646832191780822,
+      "spread": 0.27157864208508165,
+      "crosses_half": true
+    },
+    "sc_entropy_short": {
+      "min": 0.20226021443059977,
+      "max": 0.7855308219178081,
+      "spread": 0.5832706074872083,
+      "crosses_half": true
+    },
+    "agreement_short": {
+      "min": 0.20205479452054792,
+      "max": 0.8065778035352072,
+      "spread": 0.6045230090146594,
+      "crosses_half": true
+    },
+    "think_tokens_short": {
+      "min": 0.3084332191780822,
+      "max": 0.5021095537757437,
+      "spread": 0.19367633459766154,
+      "crosses_half": true
+    },
+    "frac_closed_short": {
+      "min": 0.49771167048054926,
+      "max": 0.7602739726027398,
+      "spread": 0.2625623021221905,
+      "crosses_half": true
+    },
+    "mk_wait_short": {
+      "min": 0.24315068493150682,
+      "max": 0.5786434496567505,
+      "spread": 0.3354927647252437,
+      "crosses_half": true
+    },
+    "mk_but_short": {
+      "min": 0.3167808219178082,
+      "max": 0.5788317757009346,
+      "spread": 0.2620509537831264,
+      "crosses_half": true
+    },
+    "mk_actually_short": {
+      "min": 0.4280821917808219,
+      "max": 0.7279049550854825,
+      "spread": 0.29982276330466057,
+      "crosses_half": true
+    },
+    "mk_hmm_short": {
+      "min": 0.2397260273972603,
+      "max": 0.5214888443935928,
+      "spread": 0.2817628169963325,
+      "crosses_half": true
+    },
+    "mk_alternatively_short": {
+      "min": 0.3643871341640104,
+      "max": 0.5250643592677345,
+      "spread": 0.16067722510372412,
+      "crosses_half": true
+    },
+    "mk_recheck_short": {
+      "min": 0.2482876712328767,
+      "max": 0.6766154737757172,
+      "spread": 0.4283278025428405,
+      "crosses_half": true
+    }
+  }
+}

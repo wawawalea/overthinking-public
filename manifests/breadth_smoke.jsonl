@@ -1,0 +1,1 @@
+{"priority": 1, "model": "OLMo-7B", "family": "science_mc", "shard": 0, "nshards": 2, "budgets": "core", "subset_size": 0, "seed": 1234, "gendir": "data/tts/gen_p3"}

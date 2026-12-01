@@ -1,0 +1,14 @@
+{
+  "within_task_corr": 0.5297,
+  "within_model_corr": -0.0388,
+  "task_var_share": 0.7175,
+  "model_var_share": 0.0663,
+  "task_var_share_marginal": 0.7278,
+  "model_var_share_marginal": 0.0765,
+  "n_cells": 25,
+  "minpos": 20,
+  "n_families": 6,
+  "n_models": 6,
+  "method": "type-II (partial) SS pooled over 11 signal dims; marginal reported for continuity",
+  "_provenance": "analysis_rev/revision/a6_variance_decomp.py (re-commits the missing Fig-1 script)"
+}

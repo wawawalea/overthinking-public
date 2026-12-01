@@ -1,0 +1,68 @@
+{
+  "label": "k24_strict",
+  "n_rows": 17628,
+  "n_positive": 554,
+  "indist": {
+    "signals": 0.8531,
+    "expensive_diff_2048": 0.8255,
+    "cheap_Pshort": 0.5688,
+    "cheap_pred": 0.7783,
+    "signals_plus_cheap_Pshort": 0.8632,
+    "signals_resid_cheap_Pshort": 0.8681,
+    "signals_resid_cheap_pred": 0.7495,
+    "signals_resid_expensive_diff": 0.8124
+  },
+  "transfer": {
+    "signals": {
+      "x_task": 0.5605,
+      "x_model": 0.8448,
+      "n_task_folds": 5,
+      "n_base_folds": 4
+    },
+    "expensive_diff_2048": {
+      "x_task": 0.7333,
+      "x_model": 0.8347,
+      "n_task_folds": 5,
+      "n_base_folds": 4
+    },
+    "cheap_Pshort": {
+      "x_task": 0.5636,
+      "x_model": 0.5606,
+      "n_task_folds": 5,
+      "n_base_folds": 4
+    },
+    "cheap_pred": {
+      "x_task": 0.5386,
+      "x_model": 0.7862,
+      "n_task_folds": 5,
+      "n_base_folds": 4
+    }
+  },
+  "verdict": {
+    "bullet1_cheap_difficulty_task_locked": {
+      "x_task_expensive_P2048": 0.7333,
+      "x_task_cheap_P512": 0.5636,
+      "x_task_cheap_pred": 0.5386,
+      "direction_holds": true,
+      "k8_ref": {
+        "exp": 0.6889,
+        "p512": 0.6202,
+        "pred": 0.5223
+      }
+    },
+    "bullet2_signals_not_redundant": {
+      "signals_resid_cheap_Pshort": 0.8681,
+      "cheap_Pshort_alone": 0.5688,
+      "union": 0.8632,
+      "signals_alone": 0.8531,
+      "direction_holds": true,
+      "k8_ref": {
+        "resid": 0.7847,
+        "cheap": 0.6335,
+        "union": 0.8126
+      }
+    },
+    "both_bullets_hold": true
+  },
+  "_note": "R5: \u00a74.4 cheap-difficulty defense under the denoised (k24-strict) label. Pooled single run (no seed); k8 baseline from o2_cheap_difficulty.json."
+}

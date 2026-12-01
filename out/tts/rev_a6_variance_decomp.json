@@ -1,0 +1,69 @@
+{
+  "minpos": 20,
+  "n_cells": 25,
+  "n_families": 6,
+  "n_models": 6,
+  "within_task_corr": 0.5297,
+  "within_model_corr": -0.0388,
+  "variance_shares": {
+    "marginal": {
+      "task": 0.7278,
+      "model": 0.0765
+    },
+    "type2": {
+      "task": 0.7175,
+      "model": 0.0663
+    },
+    "n_cells": 25
+  },
+  "minpos_sweep": {
+    "1": {
+      "n_cells": 42,
+      "task_type2": 0.6033,
+      "model_type2": 0.0637,
+      "task_marginal": 0.6272,
+      "model_marginal": 0.0876
+    },
+    "3": {
+      "n_cells": 36,
+      "task_type2": 0.6339,
+      "model_type2": 0.0737,
+      "task_marginal": 0.625,
+      "model_marginal": 0.0648
+    },
+    "5": {
+      "n_cells": 33,
+      "task_type2": 0.6821,
+      "model_type2": 0.0612,
+      "task_marginal": 0.6838,
+      "model_marginal": 0.063
+    },
+    "10": {
+      "n_cells": 30,
+      "task_type2": 0.6774,
+      "model_type2": 0.0623,
+      "task_marginal": 0.6929,
+      "model_marginal": 0.0778
+    },
+    "20": {
+      "n_cells": 25,
+      "task_type2": 0.7175,
+      "model_type2": 0.0663,
+      "task_marginal": 0.7278,
+      "model_marginal": 0.0765
+    }
+  },
+  "bootstrap_ci": {
+    "task_ci": [
+      0.4096,
+      0.7976
+    ],
+    "model_ci": [
+      0.0416,
+      0.2019
+    ],
+    "p_task_le_model": 0.0,
+    "n_boot": 1000
+  },
+  "disclose": ">=20-positive (model, task-family) cell filter: 25 of 48 cells, 6 of 8 families, 6 of 6 models represented."
+}

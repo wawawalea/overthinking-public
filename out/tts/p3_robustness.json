@@ -1,0 +1,91 @@
+{
+  "R1_tau_sweep": {
+    "0.05": {
+      "model_mean": 0.766,
+      "task_mean": 0.519,
+      "n_pos": 2747,
+      "task_var": 0.63,
+      "model_var": 0.1
+    },
+    "0.1": {
+      "model_mean": 0.766,
+      "task_mean": 0.519,
+      "n_pos": 2747,
+      "task_var": 0.63,
+      "model_var": 0.1
+    },
+    "0.15": {
+      "model_mean": 0.825,
+      "task_mean": 0.597,
+      "n_pos": 1261,
+      "task_var": 0.679,
+      "model_var": 0.149
+    },
+    "0.2": {
+      "model_mean": 0.825,
+      "task_mean": 0.597,
+      "n_pos": 1261,
+      "task_var": 0.679,
+      "model_var": 0.149
+    }
+  },
+  "R2_continuous_bestrho": {
+    "by_model": {
+      "14B": 0.6971759553041259,
+      "7B": 0.5883797676512689,
+      "Llama-8B": 0.6891793164731486,
+      "OLMo-7B": 0.5972609728821369,
+      "Phi4-14B": 0.6563689289576247,
+      "QwQ-32B": 0.6713012020441788
+    },
+    "by_task": {
+      "counting": 0.7285839880536111,
+      "gsm8k": 0.7236556103664492,
+      "livecodebench": 0.5455554025128024,
+      "logic": 0.45003382206639014,
+      "math": 0.4803536197195744,
+      "regression": 0.5988586587996692,
+      "science_mc": 0.11390749921775802,
+      "scienceqa": 0.21166855272417015
+    }
+  },
+  "R3_high_positive_only": {
+    "tasks": [
+      "gsm8k",
+      "livecodebench",
+      "logic",
+      "math",
+      "science_mc",
+      "scienceqa"
+    ],
+    "model_mean": 0.733,
+    "task_mean": 0.533
+  },
+  "R4_cause_vs_symptom": {
+    "difficulty_only": {
+      "in_dist": 0.748,
+      "x_model": 0.742,
+      "x_task": 0.688
+    },
+    "signals_only": {
+      "in_dist": 0.78,
+      "x_model": 0.766,
+      "x_task": 0.519
+    },
+    "both": {
+      "in_dist": 0.826,
+      "x_model": 0.796,
+      "x_task": 0.6
+    }
+  },
+  "R5_bootstrap95": {
+    "model_mean_ci": [
+      0.756,
+      0.777
+    ],
+    "task_mean_ci": [
+      0.494,
+      0.543
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "models": [
+    "7B",
+    "14B"
+  ],
+  "n": 3116,
+  "continuous": {
+    "cv_r2_MU": 0.46482038677172044,
+    "spearman_pred_vs_MU": 0.7027260587177279
+  },
+  "tau_sweep": {
+    "0.05": {
+      "n_overthink": 181,
+      "auroc_signals": 0.7865351492277428,
+      "auroc_signals_given_difficulty": 0.7566839534292733,
+      "auroc_difficulty": 0.6924986117255075
+    },
+    "0.10": {
+      "n_overthink": 181,
+      "auroc_signals": 0.7865351492277428,
+      "auroc_signals_given_difficulty": 0.7566839534292733,
+      "auroc_difficulty": 0.6924986117255075
+    },
+    "0.15": {
+      "n_overthink": 87,
+      "auroc_signals": 0.8268993598281744,
+      "auroc_signals_given_difficulty": 0.7853697779700443,
+      "auroc_difficulty": 0.7393358454480253
+    },
+    "0.20": {
+      "n_overthink": 87,
+      "auroc_signals": 0.8268993598281744,
+      "auroc_signals_given_difficulty": 0.7853697779700443,
+      "auroc_difficulty": 0.7393358454480253
+    }
+  }
+}

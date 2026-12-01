@@ -1,0 +1,76 @@
+{
+  "taskprior_transfer": {
+    "task_prior_per_base": {
+      "Llama": 0.8352,
+      "OLMo": 0.8413,
+      "Phi": 0.7742,
+      "Qwen": 0.8343
+    },
+    "task_prior_mean": 0.8213,
+    "signals_per_base": {
+      "Llama": 0.8278,
+      "OLMo": 0.8062,
+      "Phi": 0.6553,
+      "Qwen": 0.776
+    },
+    "signals_mean": 0.7663
+  },
+  "within_task_heldout_base": {
+    "per_family": {
+      "counting": 0.5246,
+      "gsm8k": 0.7114,
+      "livecodebench": 0.4902,
+      "logic": 0.8006,
+      "math": 0.6603,
+      "science_mc": 0.4914,
+      "scienceqa": 0.6845
+    },
+    "mean": 0.6233
+  },
+  "paired_matched": {
+    "n_cells": 92,
+    "x_model_macro": 0.6657,
+    "x_task_macro": 0.597,
+    "gap": 0.0687,
+    "wilcoxon_stat": 1240.0,
+    "wilcoxon_p": 0.00046418996924354686,
+    "per_family": {
+      "counting": {
+        "x_model": 0.6622,
+        "x_task": 0.4953,
+        "n": 4
+      },
+      "gsm8k": {
+        "x_model": 0.7657,
+        "x_task": 0.5759,
+        "n": 18
+      },
+      "livecodebench": {
+        "x_model": 0.528,
+        "x_task": 0.5543,
+        "n": 8
+      },
+      "logic": {
+        "x_model": 0.8241,
+        "x_task": 0.8053,
+        "n": 8
+      },
+      "math": {
+        "x_model": 0.6644,
+        "x_task": 0.5983,
+        "n": 18
+      },
+      "science_mc": {
+        "x_model": 0.4951,
+        "x_task": 0.4802,
+        "n": 18
+      },
+      "scienceqa": {
+        "x_model": 0.7291,
+        "x_task": 0.6825,
+        "n": 18
+      }
+    }
+  },
+  "note": "reframe transfer as a CONSEQUENCE of the thesis: what transfers across models is the task-level overthink propensity itself (task-specificity), not behavioral signal."
+}

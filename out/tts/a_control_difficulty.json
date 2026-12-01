@@ -1,0 +1,47 @@
+{
+  "7B": {
+    "n": 1558,
+    "n_overthink": 117,
+    "auroc_signals": 0.7444379200104392,
+    "auroc_difficulty": 0.6580573794314253,
+    "auroc_difficulty_rank": 0.6662514754117808,
+    "auroc_signals_given_difficulty_residual": 0.7487321838466877,
+    "auroc_signals_given_difficulty_strata": 0.770747095868489,
+    "strata_sc_entropy_short": 0.3027829569517642,
+    "raw_sc_entropy_short": 0.38866646500234286,
+    "strata_conf_short": 0.4804205917418324,
+    "raw_conf_short": 0.44219054906077815,
+    "strata_agreement_short": 0.6857547773245865,
+    "raw_agreement_short": 0.5939340557661168
+  },
+  "14B": {
+    "n": 1558,
+    "n_overthink": 64,
+    "auroc_signals": 0.827455655957162,
+    "auroc_difficulty": 0.6811150853413653,
+    "auroc_difficulty_rank": 0.7094680806559572,
+    "auroc_signals_given_difficulty_residual": 0.7742532630522088,
+    "auroc_signals_given_difficulty_strata": 0.8094164424338451,
+    "strata_sc_entropy_short": 0.3335444219907658,
+    "raw_sc_entropy_short": 0.42777359437751006,
+    "strata_conf_short": 0.2872876039144616,
+    "raw_conf_short": 0.23125836680053546,
+    "strata_agreement_short": 0.6648465785328584,
+    "raw_agreement_short": 0.5576629434404283
+  },
+  "pooled": {
+    "n": 3116,
+    "n_overthink": 181,
+    "auroc_signals": 0.7865351492277428,
+    "auroc_difficulty": 0.6902849021619435,
+    "auroc_difficulty_rank": 0.6924986117255075,
+    "auroc_signals_given_difficulty_residual": 0.7566839534292733,
+    "auroc_signals_given_difficulty_strata": 0.7890873407687041,
+    "strata_sc_entropy_short": 0.32182698678212224,
+    "raw_sc_entropy_short": 0.4032339736651388,
+    "strata_conf_short": 0.4358101036975513,
+    "raw_conf_short": 0.3849294568317223,
+    "strata_agreement_short": 0.6703517248185044,
+    "raw_agreement_short": 0.5802460304761545
+  }
+}

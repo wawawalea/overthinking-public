@@ -1,0 +1,10 @@
+{"priority": 1, "model": "14B", "family": "math", "shard": 0, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 1, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 2, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 3, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 4, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 5, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 6, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 7, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 8, "nshards": 10, "budgets": "full", "subset_size": 0}
+{"priority": 1, "model": "14B", "family": "math", "shard": 9, "nshards": 10, "budgets": "full", "subset_size": 0}
